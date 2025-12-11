@@ -1,0 +1,8 @@
+@import url("../style.css");
+
+.sign-in{ max-width:420px; margin:60px auto; }
+.auth-card{ background:#fff; padding:20px; border-radius:8px; border:1px solid rgba(229,232,237,1); }
+.auth-card form{ display:flex; flex-direction:column; gap:10px; }
+.auth-card input{ padding:10px; border:1px solid rgba(229,232,237,1); border-radius:6px; }
+.auth-card .btn{ background:#FF3F3A; color:#fff; border:none; padding:10px; border-radius:6px; }
+
